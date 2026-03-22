@@ -1,0 +1,52 @@
+[gd_project type="project" format=3]
+
+[application]
+
+config/name="Glitch"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.2")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/dpi/allow_hidpi=true
+
+[input]
+
+move_forward={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"device":-1,"ctrl_pressed":false,"shift_pressed":false,"alt_pressed":false,"meta_pressed":false,"keycode":87,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"pressed":false,"echo":false,"script":null)]
+}
+move_back={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"device":-1,"ctrl_pressed":false,"shift_pressed":false,"alt_pressed":false,"meta_pressed":false,"keycode":83,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"pressed":false,"echo":false,"script":null)]
+}
+move_left={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"device":-1,"ctrl_pressed":false,"shift_pressed":false,"alt_pressed":false,"meta_pressed":false,"keycode":65,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"pressed":false,"echo":false,"script":null)]
+}
+move_right={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"device":-1,"ctrl_pressed":false,"shift_pressed":false,"alt_pressed":false,"meta_pressed":false,"keycode":68,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"pressed":false,"echo":false,"script":null)]
+}
+jump={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"device":-1,"ctrl_pressed":false,"shift_pressed":false,"alt_pressed":false,"meta_pressed":false,"keycode":32,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"pressed":false,"echo":false,"script":null)]
+}
+flashlight={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"device":-1,"ctrl_pressed":false,"shift_pressed":false,"alt_pressed":false,"meta_pressed":false,"keycode":70,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"pressed":false,"echo":false,"script":null)]
+}
+ptt={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"device":-1,"ctrl_pressed":false,"shift_pressed":false,"alt_pressed":false,"meta_pressed":false,"keycode":86,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"pressed":false,"echo":false,"script":null)]
+}
+emote={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"device":-1,"ctrl_pressed":false,"shift_pressed":false,"alt_pressed":false,"meta_pressed":false,"keycode":69,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"pressed":false,"echo":false,"script":null)]
+}
+
+[rendering]
+
+environment/defaults/default_clear_color=Color(0.03, 0.03, 0.04, 1)
